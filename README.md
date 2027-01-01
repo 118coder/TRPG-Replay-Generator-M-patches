@@ -6,16 +6,17 @@
 
 ## 当前状态
 
-- 最新版本：**`0.2.1`**（补丁修订 `r8`）
-- 最新摘要：演出台拖动画元件自动录成精简关键帧；阿里云云端语音可配 Key 测连通听真声；AVG 卡片 Tab 菜单、问号手册、秒切与角标优化。
-- 完整便携包（回退源）：[MoWorkshop-0.2.1-portable.zip](https://github.com/118coder/echo-workshop-m/releases/download/v0.2.1/MoWorkshop-0.2.1-portable.zip)（108.93 MB）
+- 最新版本：**`0.2.1`**（补丁修订 `r9`）
+- 最新摘要：软件正式更名为「回声工坊：M」，启用独立热更新补丁仓库（仅保留最近 10 次补丁，发版后 3 小时内自动生成）；上线演出台录制关键帧、阿里云云端语音、AVG 卡片 Tab 菜单与剧本秒切，并统一更新记录为总分架构。
+- 完整便携包（回退源）：[MoWorkshop-0.2.1-portable.zip](https://github.com/118coder/echo-workshop-m/releases/download/v0.2.1/MoWorkshop-0.2.1-portable.zip)（108.92 MB）
 - 更新清单：[`update-manifest.json`](https://raw.githubusercontent.com/118coder/echo-workshop-m-patches/main/update-manifest.json)
-- 最近同步：2027-01-01 15:08 UTC
+- 最近同步：2027-01-01 15:14 UTC
 
 ## 当前保留的补丁（最多 10 个）
 
 | 路径 | 补丁文件 | 大小 | SHA-256 |
 | --- | --- | ---: | --- |
+| `0.2.1-r8` → `0.2.1-r9` | [`MoWorkshop-patch-0.2.1-r8-to-0.2.1-r9.zip`](https://github.com/118coder/echo-workshop-m-patches/releases/download/patch-0.2.1-r8-to-0.2.1-r9/MoWorkshop-patch-0.2.1-r8-to-0.2.1-r9.zip) | 30.39 MB | `cc9fffa005db…` |
 | `0.2.1-r7` → `0.2.1-r8` | [`MoWorkshop-patch-0.2.1-r7-to-0.2.1-r8.zip`](https://github.com/118coder/echo-workshop-m-patches/releases/download/patch-0.2.1-r7-to-0.2.1-r8/MoWorkshop-patch-0.2.1-r7-to-0.2.1-r8.zip) | 31.05 MB | `3126abe6c02e…` |
 | `0.2.1-r6` → `0.2.1-r7` | [`MoWorkshop-patch-0.2.1-r6-to-0.2.1-r7.zip`](https://github.com/118coder/echo-workshop-m-patches/releases/download/patch-0.2.1-r6-to-0.2.1-r7/MoWorkshop-patch-0.2.1-r6-to-0.2.1-r7.zip) | 93 KB | `9b65ca761c20…` |
 | `0.2.1-r5` → `0.2.1-r6` | [`MoWorkshop-patch-0.2.1-r5-to-0.2.1-r6.zip`](https://github.com/118coder/echo-workshop-m-patches/releases/download/patch-0.2.1-r5-to-0.2.1-r6/MoWorkshop-patch-0.2.1-r5-to-0.2.1-r6.zip) | 29.83 MB | `e20d0c031640…` |
