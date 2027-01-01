@@ -1,2 +1,32 @@
-# echo-workshop-m-patches
-回声工坊：M（Echo Workshop: M）官方热更新补丁分发仓库 · 仅保留最近 10 次补丁
+# 回声工坊：M · 热更新补丁仓库
+
+本仓库专门用于分发 **[回声工坊：M（Echo Workshop: M）](https://github.com/118coder/echo-workshop-m)** 的增量热更新补丁，由主仓库在每次发版后 **3 小时内自动编译并推送**。
+
+> **保留策略**：本仓库**仅保留最近 10 次补丁**，超过 10 次的历史补丁 Release 与 Tag 会自动清理。
+
+## 当前状态
+
+- 最新版本：**`0.2.1`**（补丁修订 `r8`）
+- 最新摘要：演出台拖动画元件自动录成精简关键帧；阿里云云端语音可配 Key 测连通听真声；AVG 卡片 Tab 菜单、问号手册、秒切与角标优化。
+- 完整便携包（回退源）：[MoWorkshop-0.2.1-portable.zip](https://github.com/118coder/echo-workshop-m/releases/download/v0.2.1/MoWorkshop-0.2.1-portable.zip)（108.93 MB）
+- 更新清单：[`update-manifest.json`](https://raw.githubusercontent.com/118coder/echo-workshop-m-patches/main/update-manifest.json)
+- 最近同步：2027-01-01 15:08 UTC
+
+## 当前保留的补丁（最多 10 个）
+
+| 路径 | 补丁文件 | 大小 | SHA-256 |
+| --- | --- | ---: | --- |
+| `0.2.1-r7` → `0.2.1-r8` | [`MoWorkshop-patch-0.2.1-r7-to-0.2.1-r8.zip`](https://github.com/118coder/echo-workshop-m-patches/releases/download/patch-0.2.1-r7-to-0.2.1-r8/MoWorkshop-patch-0.2.1-r7-to-0.2.1-r8.zip) | 31.05 MB | `3126abe6c02e…` |
+| `0.2.1-r6` → `0.2.1-r7` | [`MoWorkshop-patch-0.2.1-r6-to-0.2.1-r7.zip`](https://github.com/118coder/echo-workshop-m-patches/releases/download/patch-0.2.1-r6-to-0.2.1-r7/MoWorkshop-patch-0.2.1-r6-to-0.2.1-r7.zip) | 93 KB | `9b65ca761c20…` |
+| `0.2.1-r5` → `0.2.1-r6` | [`MoWorkshop-patch-0.2.1-r5-to-0.2.1-r6.zip`](https://github.com/118coder/echo-workshop-m-patches/releases/download/patch-0.2.1-r5-to-0.2.1-r6/MoWorkshop-patch-0.2.1-r5-to-0.2.1-r6.zip) | 29.83 MB | `e20d0c031640…` |
+| `0.2.1-r4` → `0.2.1-r5` | [`MoWorkshop-patch-0.2.1-r4-to-0.2.1-r5.zip`](https://github.com/118coder/echo-workshop-m-patches/releases/download/patch-0.2.1-r4-to-0.2.1-r5/MoWorkshop-patch-0.2.1-r4-to-0.2.1-r5.zip) | 232 KB | `e84f57523560…` |
+| `0.2.1-r3` → `0.2.1-r4` | [`MoWorkshop-patch-0.2.1-r3-to-0.2.1-r4.zip`](https://github.com/118coder/echo-workshop-m-patches/releases/download/patch-0.2.1-r3-to-0.2.1-r4/MoWorkshop-patch-0.2.1-r3-to-0.2.1-r4.zip) | 23 KB | `a9a92eb5f04b…` |
+| `0.2.1-r2` → `0.2.1-r3` | [`MoWorkshop-patch-0.2.1-r2-to-0.2.1-r3.zip`](https://github.com/118coder/echo-workshop-m-patches/releases/download/patch-0.2.1-r2-to-0.2.1-r3/MoWorkshop-patch-0.2.1-r2-to-0.2.1-r3.zip) | 141 KB | `ccdc266efcc6…` |
+| `0.2.1-r1` → `0.2.1-r2` | [`MoWorkshop-patch-0.2.1-r1-to-0.2.1-r2.zip`](https://github.com/118coder/echo-workshop-m-patches/releases/download/patch-0.2.1-r1-to-0.2.1-r2/MoWorkshop-patch-0.2.1-r1-to-0.2.1-r2.zip) | 29.72 MB | `167a65be1696…` |
+| `0.2.1-r0` → `0.2.1-r1` | [`MoWorkshop-patch-0.2.1-r0-to-0.2.1-r1.zip`](https://github.com/118coder/echo-workshop-m-patches/releases/download/patch-0.2.1-r0-to-0.2.1-r1/MoWorkshop-patch-0.2.1-r0-to-0.2.1-r1.zip) | 31.01 MB | `41ad3d943641…` |
+
+## 使用说明
+
+- 请勿手动下载补丁解压覆盖程序目录。
+- 请在软件内打开 **「设置 → 关于 → 检查更新」**，客户端会自动校验本地版本并选择最小更新路径。
+- 如果错过太多补丁或完整包更小，软件会自动回退至主仓库下载完整便携包。
